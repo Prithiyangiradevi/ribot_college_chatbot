@@ -1,4 +1,4 @@
-### Author: Riya Nakarmi ###
+
 ### College Project ###
 
 
