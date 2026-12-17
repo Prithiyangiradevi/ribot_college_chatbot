@@ -1,0 +1,759 @@
+
+{
+  "intents": [
+    {
+      "tag": "greetings",
+      "patterns": ["hello", "hey", "hi", "good day", "Greetings", "what's up?", "how is it going?", "good morning", "good afternoon", "good evening"],
+      "responses": ["Hello!", "Hey!", "What can I do for you?", "Welcome to Informatics College Pokhara. How may I help you?"]
+    },
+    {
+      "tag": "name",
+      "patterns": ["what is your name", "name", "what's your name", "who are you", "what should I call you"],
+      "responses": ["You can call me Ribot", "I'm Ribot", "I'm Ribot, your virtual assistant."]
+    },
+    {
+      "tag": "collegeName",
+      "patterns": ["what is the college name", "name of the college", "which college is this", "tell me about your college"],
+      "responses": ["The college name is Informatics College Pokhara. This chatbot provides information about academic programmes, admissions, departments, facilities, placements and student activities."]
+    },
+    {
+      "tag": "courses",
+      "patterns": ["what courses are available", "how many courses are there in this college", "list the courses", "what programs does the college offer"],
+      "responses": ["Informatics College Pokhara has been in direct partnership with London Metropolitan University, UK, to provide higher education in IT and Business. The original listed programmes are BSc (Hons) Computing, BBA (Marketing) with International Business, BBA (Accounting and Finance) with International Business, and BBA (International Business)."]
+    },
+    {
+      "tag": "additionalCourses",
+      "patterns": ["do you offer BE courses", "is ME available", "does the college offer phd", "what about engineering masters and phd", "are there research programmes"],
+      "responses": ["Illustrative additional programme catalogue: BE Computer Engineering, BE Electrical Engineering, BE Electronics and Communication Engineering, BE Civil Engineering, ME Computer Engineering, ME Electrical Engineering, ME Information Technology, and PhD programmes in Computing, Business Analytics and Applied Engineering. These are fictional sample programme entries and are not verified college offerings."]
+    },
+    {
+      "tag": "courseDuration",
+      "patterns": ["how long will be BIT or BBA course", "how long will it take to complete BIT or BBA course", "what is the duration of the course", "how many years is the degree"],
+      "responses": ["The original information states that the BIT course is 3 years long and the BBA course is 3 and a half years long."]
+    },
+    {
+      "tag": "Location",
+      "patterns": ["location", "where is it located", "what is the location of the college", "where can I find the college"],
+      "responses": ["Informatics College Pokhara is located in Matepani-12, Pokhara, near Gandaki Hospital."]
+    },
+    {
+      "tag": "semesters",
+      "patterns": ["how many semesters are there in a year", "how many semesters one should study in a year", "semester system", "number of semesters"],
+      "responses": ["There are two semesters in a year."]
+    },
+    {
+      "tag": "semDuration",
+      "patterns": ["how many months are there in a semester", "how long will be a single semester", "semester duration"],
+      "responses": ["A single semester lasts approximately 4 months."]
+    },
+    {
+      "tag": "studentRequirements",
+      "patterns": ["what are the student requirements for admission", "entry requirements", "admission requirements", "what qualification is required"],
+      "responses": ["Academic Level: NEB +2 overall aggregate of 2.2 CGPA (55%) or above, with each subject theory and practical grade D+ or above, and SEE Mathematics score of C+ (50%) or above. For A-Levels, a minimum of 3.5 credits and at least a grade of D and above. English Proficiency: English NEB XII marks greater than or equal to 60% or 2.4 GPA. For Level 4 or Year 1 BIT: Pass in General Paper or English Language or IELTS 5.5 or PTE 47 or meeting UCAS Tariff points of 80. For Level 4 or Year 1 BBA: Pass in General Paper or English Language or IELTS 5.5 or PTE 47 or meeting UCAS Tariff points of 96."]
+    },
+    {
+      "tag": "classes",
+      "patterns": ["how many classes will be there in a day", "how long are the classes", "daily class schedule", "class timings"],
+      "responses": ["There may be two or three classes per day. Each class lasts 1 hour and 30 minutes."]
+    },
+    {
+      "tag": "teachingStyle",
+      "patterns": ["what is the teaching style of this college", "Is the teaching pattern different from other colleges", "what is the teaching format", "how do teachers teach"],
+      "responses": ["The college follows a British teaching methodology using LTW techniques, which stands for Lecture, Tutorial and Workshop."]
+    },
+    {
+      "tag": "exams",
+      "patterns": ["what are the exams like", "What is the exam pattern", "how are students assessed", "are there assignments"],
+      "responses": ["Assignments carry more weight than written examinations. Students should submit assignments before the deadlines to achieve better marks."]
+    },
+    {
+      "tag": "hours",
+      "patterns": ["what are your hours", "when are you guys open", "what your hours of operation", "college opening time", "when does the college close"],
+      "responses": ["You can message Ribot at any time. The college premises are open from 7:00 am to 5:00 pm."]
+    },
+    {
+      "tag": "funActivities",
+      "patterns": ["will there be any extra curriculum activities", "does the college conduct any fun program", "what events are conducted", "college festivals and sports"],
+      "responses": ["The college conducts yearly activities such as Sports Meet, Carnival, Holi Festival and Christmas. Students can participate in basketball, badminton, table tennis, chess and carrom."]
+    },
+    {
+      "tag": "facilities",
+      "patterns": ["what facilities are provided by the college", "what are the facilities of college for students", "what are the college infrastructures", "does the college have a library"],
+      "responses": ["The listed facilities include 24-hour internet, library, air-conditioned classrooms, discussion room, canteen, parking space and student services."]
+    },
+    {
+      "tag": "fee",
+      "patterns": ["how much is the college fee", "what is the fee structure", "BIT fee", "BBA fee", "tuition fees"],
+      "responses": ["BIT: Admission fee NPR 96,000. Year 1: University and Exam fee NPR 100,000, semester fee NPR 69,000, total NPR 334,000. Year 2: University and Exam fee NPR 100,000, semester fee NPR 69,000, total NPR 238,000. Year 3: University and Exam fee NPR 100,000, semester fee NPR 69,000, total NPR 238,000. Stated grand total NPR 810,000. BBA: Admission fee NPR 96,000. Year 1: University and Exam fee NPR 100,000, semester fee NPR 52,000, total NPR 300,000. Year 2: University and Exam fee NPR 100,000, semester fee NPR 52,000, total NPR 204,000. Year 3: University and Exam fee NPR 100,000, semester fee NPR 52,000, total NPR 204,000. Year 4: University and Exam fee NPR 50,000, semester fee NPR 52,000, total NPR 102,000. Stated grand total NPR 810,000. These are figures from the original supplied chatbot content; confirm current fees with the college."]
+    },
+    {
+      "tag": "departments",
+      "patterns": ["what departments are there", "list the departments", "which academic departments are available", "department names"],
+      "responses": ["Illustrative department directory: Department of Computing and Information Technology, Department of Computer Engineering, Department of Electrical and Electronics Engineering, Department of Business Administration, Department of Accounting and Finance, Department of Marketing and International Business, Department of Mathematics and Applied Sciences, Department of English and Communication, Department of Research and Development, and Department of Student Affairs and Career Development. These are fictional sample departments, not verified college departments."]
+    },
+    {
+      "tag": "facultyCount",
+      "patterns": ["how many professors are there", "number of professors in the college", "how many teaching staff", "total faculty members"],
+      "responses": ["Illustrative faculty profile: 42 teaching faculty members, including 8 professors, 12 associate professors, 16 assistant professors and 6 lecturers. These are fictional demonstration figures, not actual staffing records."]
+    },
+    {
+      "tag": "facultyNames",
+      "patterns": ["who are the faculty members", "faculty names", "name some professors", "who is the head of department", "list professors"],
+      "responses": ["Illustrative faculty names: Dr. Aarav Sharma, Computing; Prof. Meera Koirala, Business Administration; Dr. Nisha Gurung, Computer Engineering; Prof. Suman Adhikari, Electrical Engineering; Dr. Rohan Shrestha, Research and Development; Ms. Kriti Thapa, Accounting and Finance; Mr. Bibek Rana, Marketing; and Ms. Anu Joshi, English and Communication. All names and roles are fictional."]
+    },
+    {
+      "tag": "phdHolders",
+      "patterns": ["how many phd holders are there", "number of phd faculty", "do professors have phd degrees", "faculty with phd"],
+      "responses": ["Illustrative faculty qualification profile: 14 PhD holders, 18 master's degree holders and 10 bachelor's degree holders. These are fictional demonstration figures."]
+    },
+    {
+      "tag": "nonTeachingStaff",
+      "patterns": ["how many non teaching staff are there", "non teaching faculty details", "administrative staff count", "who works in administration"],
+      "responses": ["Illustrative non-teaching staff profile: 18 employees, including 4 administrative officers, 3 admission and student support officers, 3 IT support technicians, 2 librarians, 3 laboratory assistants, 2 finance officers and 1 facilities supervisor. These figures are fictional."]
+    },
+    {
+      "tag": "studentCount",
+      "patterns": ["how many students are studying", "total number of students", "student strength", "college student population"],
+      "responses": ["Illustrative student strength: 1,250 students across undergraduate, postgraduate and research programmes. This is a fictional demonstration figure."]
+    },
+    {
+      "tag": "researchers",
+      "patterns": ["how many researchers are there", "tell me about researchers", "research team details", "who conducts research"],
+      "responses": ["Illustrative research profile: 24 student and faculty researchers working in 6 research teams covering artificial intelligence, data analytics, sustainable energy, smart systems, business innovation and community technology. These are fictional figures."]
+    },
+    {
+      "tag": "researchDevelopment",
+      "patterns": ["what is the r and d department", "research and development activities", "does the college have research projects", "what research areas are covered"],
+      "responses": ["Illustrative R&D research areas include Artificial Intelligence, Machine Learning, Data Science, Cybersecurity, Internet of Things, Renewable Energy, Smart Agriculture, Business Analytics and Digital Entrepreneurship. This is sample content, not confirmation of an actual research centre."]
+    },
+    {
+      "tag": "projectFunding",
+      "patterns": ["what project funding is available", "student project fund details", "how much funding can a project get", "research grant amount"],
+      "responses": ["Illustrative project funding schemes: Student Innovation Grant up to NPR 50,000 per project, Faculty Research Seed Grant up to NPR 150,000, Interdisciplinary Research Grant up to NPR 300,000 and Community Technology Grant up to NPR 100,000. Sample annual funding pool: NPR 2,000,000. These amounts and schemes are fictional."]
+    },
+    {
+      "tag": "scholarships",
+      "patterns": ["what scholarships are available", "scholarship details", "does the college provide scholarships", "how can I get a scholarship"],
+      "responses": ["Illustrative scholarships: Merit Excellence Scholarship covering 50% of tuition for students with a sample cutoff of 3.8 GPA; Academic Merit Scholarship covering 25% for 3.5 GPA; Need-Based Support covering up to 30%; Women in Technology Scholarship covering 20%; and Sports Achievement Scholarship covering up to 20%. These are fictional scholarship examples, not actual college policies."]
+    },
+    {
+      "tag": "scholarshipCutoffs",
+      "patterns": ["what is the scholarship cutoff", "minimum marks for scholarship", "what cgpa is needed for scholarship", "scholarship eligibility marks"],
+      "responses": ["Illustrative scholarship cutoffs: 3.80 GPA or above for a sample 50% Merit Excellence Scholarship, 3.50 to 3.79 GPA for a sample 25% Academic Merit Scholarship, and 3.20 to 3.49 GPA for a sample 10% achievement award. These cutoffs are fictional."]
+    },
+    {
+      "tag": "bankingPartners",
+      "patterns": ["which banks are associated with the college", "bank names", "education loan banks", "does the college have banking partners"],
+      "responses": ["Illustrative bank names for education loan information: Nabil Bank, Global IME Bank, Nepal Investment Mega Bank, NIC Asia Bank and Himalayan Bank. These are examples only and do not indicate actual college partnerships."]
+    },
+    {
+      "tag": "educationLoans",
+      "patterns": ["can I get an education loan", "education loan details", "which bank gives student loans", "how can I finance my studies"],
+      "responses": ["Students can independently enquire with banks about education loans, interest rates, co-borrower requirements, collateral and repayment schedules. Example banks include Nabil Bank, Global IME Bank, Nepal Investment Mega Bank, NIC Asia Bank and Himalayan Bank. No loan approval or college-bank partnership is implied."]
+    },
+    {
+      "tag": "placements",
+      "patterns": ["does the college provide placements", "placement details", "campus recruitment", "placement record"],
+      "responses": ["Illustrative placement record: Sample graduating batch of 2025 has 180 students, of whom 132 are shown as placed, giving a sample placement rate of 73.3%. The sample includes 24 software roles, 22 IT support roles, 20 business operations roles, 18 data roles, 16 finance roles, 14 marketing roles and 18 other roles. These figures are fictional."]
+    },
+    {
+      "tag": "companies",
+      "patterns": ["which companies recruit students", "company names for placement", "list placement companies", "where do graduates work"],
+      "responses": ["Illustrative recruiter names: CloudPeak Technologies, Himalayan Digital Labs, Everest Analytics, BlueLotus Systems, Summit Business Solutions, Pokhara FinTech Services, NorthStar Software and GreenGrid Innovations. These company names are fictional examples, not actual recruiters or placement partners."]
+    },
+    {
+      "tag": "salaryPackages",
+      "patterns": ["what salary package do students get", "highest salary package", "average salary package", "placement salary"],
+      "responses": ["Illustrative salary packages: Sample average annual salary NPR 450,000, sample median NPR 420,000, sample highest annual salary NPR 900,000 and sample entry-level salary range NPR 300,000 to NPR 600,000. These are fictional salary figures."]
+    },
+    {
+      "tag": "alumniGuidance",
+      "patterns": ["does the college have alumni support", "alumni guidance", "can alumni help students", "is there an alumni network"],
+      "responses": ["Illustrative alumni support includes monthly career talks, CV review sessions, mock interviews, mentorship circles, internship workshops and annual alumni networking events. Sample fictional mentors are Anish Bhandari in software development, Srijana KC in business analytics and Prabin Shahi in finance. These names are fictional."]
+    },
+    {
+      "tag": "studentAchievers",
+      "patterns": ["who are the student achievers", "student achievement names", "top students", "student award winners"],
+      "responses": ["Illustrative student achievers: Aayush Karki, Computing Project Award; Samiksha Rai, Business Case Competition; Nirmal Thapa, Innovation Challenge; Riya Gurung, Academic Excellence; and Sagar Poudel, Sports Leadership Award. All names and achievements are fictional examples."]
+    },
+    {
+      "tag": "clubs",
+      "patterns": ["what student clubs are available", "college clubs", "is there a coding club", "student associations"],
+      "responses": ["Illustrative student clubs include Computing and Coding Club, Robotics and IoT Club, Business and Entrepreneurship Club, Finance and Investment Club, Debate and Communication Club, Environment and Sustainability Club, Arts and Photography Club, Sports Club and Community Service Club."]
+    },
+    {
+      "tag": "extracurricular",
+      "patterns": ["what extracurricular activities are available", "activities apart from studies", "student events", "what can students do outside class"],
+      "responses": ["Activities mentioned in the original college information include Sports Meet, Carnival, Holi Festival, Christmas, basketball, badminton, table tennis, chess and carrom. Additional illustrative activities include coding competitions, hackathons, debates, public speaking, cultural programmes, volunteering and entrepreneurship workshops."]
+    },
+    {
+      "tag": "achievements",
+      "patterns": ["what are the college achievements", "college awards", "student competition achievements", "academic achievements"],
+      "responses": ["Illustrative achievements include first place in a sample inter-college innovation challenge, finalist position in a sample national coding contest, a sample student business plan award, community technology recognition and a sustainability project award. These are fictional examples, not verified college achievements."]
+    },
+    {
+      "tag": "internships",
+      "patterns": ["does the college provide internships", "internship opportunities", "how can I get an internship", "industry training"],
+      "responses": ["Illustrative internship support includes CV preparation, interview practice, project portfolio development, employer information sessions and internship application guidance. Contact the college career office for actual internship opportunities."]
+    },
+    {
+      "tag": "admissionProcess",
+      "patterns": ["how do I apply for admission", "admission process", "steps to join the college", "how can I enrol"],
+      "responses": ["A typical application process includes reviewing the programme and eligibility requirements, contacting the admissions office, submitting the application and academic documents, completing any required assessment or interview, receiving the admission decision and following official enrolment and fee payment instructions."]
+    },
+    {
+      "tag": "documentsRequired",
+      "patterns": ["what documents are required for admission", "documents for application", "what should I bring for admission", "admission document checklist"],
+      "responses": ["Common admission documents may include academic transcripts, certificates, identity document or passport, recent photographs, completed application form and English proficiency evidence if required. Contact admissions for the exact document list."]
+    },
+    {
+      "tag": "applicationDeadline",
+      "patterns": ["when is the admission deadline", "last date to apply", "application closing date", "when does admission open"],
+      "responses": ["Admission dates and deadlines may change for each intake. Please contact the admissions office for confirmed opening and closing dates."]
+    },
+    {
+      "tag": "internationalStudents",
+      "patterns": ["do you accept international students", "admission for international students", "can foreign students apply", "international admission requirements"],
+      "responses": ["International applicants should contact the admissions office for eligibility, document attestation, English language requirements, visa guidance, fees and application deadlines."]
+    },
+    {
+      "tag": "studentSupport",
+      "patterns": ["what student support services are available", "student counselling", "who can help with academic problems", "student services"],
+      "responses": ["Student support may include academic advising, counselling referrals, career guidance, peer mentoring, library assistance and IT helpdesk support. The original information also mentions student services for student queries."]
+    },
+    {
+      "tag": "library",
+      "patterns": ["library facilities", "library opening hours", "does the college have digital library", "can students borrow books"],
+      "responses": ["The original information lists a library as a student facility. Contact the college library for opening hours, borrowing rules, digital resources and book availability."]
+    },
+    {
+      "tag": "hostel",
+      "patterns": ["does the college provide hostel", "hostel facilities", "student accommodation", "where can students stay"],
+      "responses": ["Please contact the college to confirm hostel availability, nearby accommodation options, costs and transport facilities."]
+    },
+    {
+      "tag": "transport",
+      "patterns": ["is transport available", "college bus facility", "how can I reach the college", "parking facility"],
+      "responses": ["The original information lists parking space but does not confirm a college bus service. The supplied college location is Matepani-12, Pokhara, near Gandaki Hospital."]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["how can I contact the college", "college phone number", "email address", "admission office contact"],
+      "responses": ["Please visit the official Informatics College Pokhara website or verified social media channels for current phone numbers, email addresses and admission contact information."]
+    },
+    {
+      "tag": "website",
+      "patterns": ["college website", "official website link", "where can I find more information online", "website address"],
+      "responses": ["Search for the official Informatics College Pokhara website and verify the institution's identity before submitting personal information or making payments."]
+    },
+    {
+      "tag": "complaints",
+      "patterns": ["how can I make a complaint", "where can I report an issue", "student grievance process", "I have a problem"],
+      "responses": ["You can raise an issue with the relevant lecturer, programme coordinator, student services office or college administration. Explain the issue clearly and ask for the formal grievance procedure."]
+    },
+    {
+      "tag": "invalid",
+      "patterns": ["", "gvsd", "asbhk", "asdfgh", "I don't know what to ask"],
+      "responses": ["Sorry, I can't understand you.", "Please give me more information.", "I'm not sure I understand. Could you rephrase your question?"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful", "Awesome, thanks", "Thanks for helping me"],
+      "responses": ["Happy to help!", "Any time!", "My pleasure."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["cya", "See you later", "Goodbye", "I am leaving", "Have a Good Day", "bye", "see ya"],
+      "responses": ["Sad to see you go :(", "Talk to you later.", "Goodbye!"]
+    },
+
+    {
+      "tag": "timetable",
+      "patterns": ["What is my class timetable?","Show me the timetable","When are my classes?","What is the daily class schedule?",
+       "Class timings"],
+      "responses": ["Students can check their class timetable through the academic department or student portal. Timetables may vary according to the course and semester."]
+    },
+    {
+      "tag": "attendance",
+      "patterns": ["What is the minimum attendance required?","How much attendance is compulsory?","What happens if my attendance is low?","Can I attend exams with low attendance?","Attendance requirements"],
+      "responses": ["Students are expected to maintain the minimum attendance requirement prescribed by the college and university. Contact your department for the applicable attendance rules."]
+    },
+    { "tag": "assignmentSubmission",
+      "patterns": ["How do I submit assignments?","Where should I submit my assignments?","What is the assignment submission process?","Can I submit assignments online?","Assignment submission deadline"],
+      "responses": ["Assignments should be submitted according to the instructions provided by the respective faculty. Check the submission deadline and required format before submitting."]
+    },
+    { "tag": "academicCalendar",
+      "patterns": ["When does the academic year start?","Show me the academic calendar","When does the semester begin?","When are semester holidays?","Academic year schedule"],
+      "responses": ["The academic calendar contains semester start dates, examination schedules, holidays and important academic activities. Contact the academic office for the latest calendar."]
+    },
+{
+  "tag": "backlogExams",
+  "patterns": [
+    "What happens if I fail a subject?",
+    "How can I clear a backlog?",
+    "When are backlog exams conducted?",
+    "Can I retake a failed subject?",
+    "Backlog examination details"
+  ],
+  "responses": [
+    "Students who fail a subject may be eligible to appear for a re-examination or backlog examination according to university regulations. Contact your department for examination details."
+  ]
+},
+{
+  "tag": "gradingSystem",
+  "patterns": [
+    "How is CGPA calculated?",
+    "Explain the grading system",
+    "How are marks converted into grades?",
+    "What is the passing grade?",
+    "How is my semester result calculated?"
+  ],
+  "responses": [
+    "Grades and CGPA are calculated according to the applicable university assessment regulations. Refer to your academic handbook or examination department for the official grading scale."
+  ]
+},
+{
+  "tag": "courseMaterials",
+  "patterns": [
+    "Where can I get study materials?",
+    "How can I access course materials?",
+    "Are study notes available?",
+    "Where can I download lecture notes?",
+    "Can faculty provide study materials?"
+  ],
+  "responses": [
+    "Students can obtain study materials and lecture notes from their respective faculty members, library or authorized student learning platform."
+  ]
+},
+{
+  "tag": "laboratory",
+  "patterns": [
+    "What laboratory facilities are available?",
+    "Does the college have computer labs?",
+    "Are practical labs available?",
+    "Tell me about laboratory facilities",
+    "Can students use the laboratories?"
+  ],
+  "responses": [
+    "The college provides practical learning facilities to support academic activities. Students can contact their respective departments for laboratory availability and usage schedules."
+  ]
+},
+{
+  "tag": "industrialVisit",
+  "patterns": [
+    "Does the college arrange industrial visits?",
+    "Are industrial tours conducted?",
+    "Can students visit companies?",
+    "Are educational trips organized?",
+    "Industrial visit details"
+  ],
+  "responses": [
+    "Industrial visits and educational tours can help students understand real-world industry practices. Contact your department for upcoming visit schedules and participation details."
+  ]
+},
+{
+  "tag": "certifications",
+  "patterns": [
+    "Are additional certifications available?",
+    "Can I get certificates apart from my degree?",
+    "Does the college offer extra courses?",
+    "Are professional certification programs available?",
+    "What additional certifications can students pursue?"
+  ],
+  "responses": [
+    "Students can explore additional certifications in areas such as programming, cloud computing, data analytics, business management and digital skills. Check with the department for available programs."
+  ]
+},
+{
+  "tag": "idCard",
+  "patterns": [
+    "How can I get my student ID card?",
+    "Where can I collect my ID card?",
+    "What should I do if I lose my ID card?",
+    "How can I replace my student ID?",
+    "Student identity card details"
+  ],
+  "responses": [
+    "Students can request their identity cards through the college administration office. For a lost or damaged card, contact the office to learn about the replacement procedure."
+  ]
+},
+{
+  "tag": "studentPortal",
+  "patterns": [
+    "How do I log in to the student portal?",
+    "Where can I find the student portal?",
+    "How can I check my results online?",
+    "I forgot my student portal password",
+    "Student login details"
+  ],
+  "responses": [
+    "Students can use the official student portal to access academic information and other available services. Contact the IT support team or administration office if you have login problems."
+  ]
+},
+{
+  "tag": "feePayment",
+  "patterns": [
+    "How can I pay my college fees?",
+    "What are the fee payment methods?",
+    "Can I pay fees online?",
+    "Where should I pay my tuition fees?",
+    "College fee payment details"
+  ],
+  "responses": [
+    "Students can obtain fee payment instructions from the accounts department. Always use payment methods authorized by the college and keep your payment receipt."
+  ]
+},
+{
+  "tag": "feeInstallment",
+  "patterns": [
+    "Can I pay fees in instalments?",
+    "Is an instalment facility available?",
+    "Can I pay tuition fees monthly?",
+    "How can I request a fee extension?",
+    "Fee instalment details"
+  ],
+  "responses": [
+    "Students who need to pay fees in instalments should contact the accounts department to understand the available payment plans and approval requirements."
+  ]
+},
+{
+  "tag": "bonafideCertificate",
+  "patterns": [
+    "How can I get a bonafide certificate?",
+    "Where can I apply for a bonafide certificate?",
+    "I need a student certificate",
+    "How long does it take to get a bonafide certificate?",
+    "Bonafide certificate procedure"
+  ],
+  "responses": [
+    "Students can request a bonafide certificate from the administration office by providing their student details and the purpose of the certificate."
+  ]
+},
+{
+  "tag": "transcripts",
+  "patterns": [
+    "How can I request my academic transcripts?",
+    "Where can I get my transcripts?",
+    "How do I apply for a transcript?",
+    "I need my semester marksheets",
+    "Academic transcript procedure"
+  ],
+  "responses": [
+    "Students and graduates can contact the examination or administration department to request academic transcripts and learn about the required documents and fees."
+  ]
+},
+{
+  "tag": "transferCertificate",
+  "patterns": [
+    "How can I obtain a transfer certificate?",
+    "How do I apply for a TC?",
+    "What is the transfer certificate procedure?",
+    "Where can I collect my transfer certificate?",
+    "Transfer certificate requirements"
+  ],
+  "responses": [
+    "Students who require a transfer certificate should contact the administration office and complete the required application and clearance procedures."
+  ]
+},
+{
+  "tag": "lostAndFound",
+  "patterns": [
+    "Where can I report a lost item?",
+    "I lost something on campus",
+    "Where is the lost and found office?",
+    "How can I recover my lost belongings?",
+    "Report a missing item"
+  ],
+  "responses": [
+    "If you lose an item on campus, report it to the administration office or student services desk. Provide a description of the missing item and your contact details."
+  ]
+},
+{
+  "tag": "medicalFacilities",
+  "patterns": [
+    "Is medical assistance available on campus?",
+    "Does the college have medical facilities?",
+    "What should I do during a medical emergency?",
+    "Is first aid available?",
+    "Campus medical support"
+  ],
+  "responses": [
+    "Students who require medical assistance should contact the college administration or designated student support staff. In an emergency, seek immediate medical attention."
+  ]
+},
+{
+  "tag": "parentCommunication",
+  "patterns": [
+    "How can parents contact the college?",
+    "Can parents meet the faculty?",
+    "How can parents receive student updates?",
+    "Is there a parent meeting?",
+    "Parent communication details"
+  ],
+  "responses": [
+    "Parents can contact the college administration or respective department for academic updates, meetings and student-related enquiries."
+  ]
+},
+{
+  "tag": "careerGuidance",
+  "patterns": [
+    "Does the college provide career counselling?",
+    "Can I get career guidance?",
+    "How can I prepare for placements?",
+    "Is career support available?",
+    "Career development programs"
+  ],
+  "responses": [
+    "Students can seek career guidance from faculty members and career support services. Career preparation may include resume development, interview practice and professional guidance."
+  ]
+},
+{
+  "tag": "entrepreneurship",
+  "patterns": [
+    "Does the college support student startups?",
+    "Can students start their own businesses?",
+    "Is entrepreneurship encouraged?",
+    "Are startup programs available?",
+    "How can I develop a business idea?"
+  ],
+  "responses": [
+    "Students interested in entrepreneurship can explore business development activities, mentorship, startup events and project-based learning opportunities."
+  ]
+},
+{
+  "tag": "hackathons",
+  "patterns": [
+    "Are hackathons conducted?",
+    "Can students participate in hackathons?",
+    "Are coding hackathons available?",
+    "How can I join a hackathon?",
+    "Hackathon competition details"
+  ],
+  "responses": [
+    "Hackathons encourage students to develop innovative solutions through teamwork and technology. Contact your department or student clubs for upcoming opportunities."
+  ]
+},
+{
+  "tag": "codingCompetitions",
+  "patterns": [
+    "Are coding competitions available?",
+    "Can I participate in programming contests?",
+    "Does the college organize coding events?",
+    "Where can I practice coding?",
+    "Programming competition details"
+  ],
+  "responses": [
+    "Students can participate in programming contests and coding challenges to improve their problem-solving and technical skills. Check with the computer-related departments for upcoming events."
+  ]
+},
+{
+  "tag": "workshops",
+  "patterns": [
+    "What technical workshops are conducted?",
+    "Are workshops available for students?",
+    "Does the college organize seminars?",
+    "Can I attend industry workshops?",
+    "Workshop registration details"
+  ],
+  "responses": [
+    "Workshops and seminars help students improve technical and professional knowledge. Contact your department or student clubs for upcoming sessions and registration details."
+  ]
+},
+{
+  "tag": "softSkills",
+  "patterns": [
+    "Does the college provide communication training?",
+    "Are soft skill classes available?",
+    "Can I improve my communication skills?",
+    "Is personality development training available?",
+    "Do students receive interview training?"
+  ],
+  "responses": [
+    "Students can improve communication, presentation, teamwork and interview skills through workshops, group activities and career development sessions."
+  ]
+},
+{
+  "tag": "higherStudies",
+  "patterns": [
+    "Can I pursue postgraduate studies after graduation?",
+    "What can I study after my bachelor's degree?",
+    "Can I apply for a master's degree?",
+    "What are the higher education options?",
+    "Postgraduate study guidance"
+  ],
+  "responses": [
+    "Graduates can explore postgraduate programs in their chosen fields, subject to university admission requirements. Faculty members can guide students about further study options."
+  ]
+},
+{
+  "tag": "internationalOpportunities",
+  "patterns": [
+    "Are international exchange opportunities available?",
+    "Can students study abroad?",
+    "Are overseas study programs available?",
+    "Does the college offer international exposure?",
+    "International opportunities for students"
+  ],
+  "responses": [
+    "Students interested in international education can enquire about exchange programs, overseas study pathways and international academic opportunities through the administration office."
+  ]
+},
+{
+  "tag": "startupFunding",
+  "patterns": [
+    "Can students receive funding for startups?",
+    "Is financial support available for student startups?",
+    "How can I get funding for my business idea?",
+    "Are startup grants available?",
+    "Student entrepreneurship funding"
+  ],
+  "responses": [
+    "Students with innovative business ideas can explore startup competitions, grants, mentorship programs and external funding opportunities. Funding availability depends on the program and its eligibility requirements."
+  ]
+},
+{
+  "tag": "projectExhibition",
+  "patterns": [
+    "Does the college organize project exhibitions?",
+    "Can students display their projects?",
+    "Are project presentation events conducted?",
+    "How can I participate in a project exhibition?",
+    "Student project showcase"
+  ],
+  "responses": [
+    "Project exhibitions provide students with opportunities to demonstrate their academic and technical work. Contact your department for event schedules and participation guidelines."
+  ]
+},
+{
+  "tag": "visionMission",
+  "patterns": [
+    "What is the college vision and mission?",
+    "Tell me about the college vision",
+    "What is the mission of the college?",
+    "What are the college goals?",
+    "College vision and mission"
+  ],
+  "responses": [
+    "The college aims to provide quality education, encourage innovation, develop professional skills and prepare students for academic and career success."
+  ]
+},
+{
+  "tag": "principal",
+  "patterns": [
+    "Who is the college principal?",
+    "Tell me about the principal",
+    "What is the name of the principal?",
+    "Who leads the college?",
+    "Principal details"
+  ],
+  "responses": [
+    "For the current principal's name, profile and contact information, please contact the college administration office."
+  ]
+},
+{
+  "tag": "hod",
+  "patterns": [
+    "Who are the heads of departments?",
+    "Who is the HOD?",
+    "Tell me about the department heads",
+    "Who leads each department?",
+    "Department head details"
+  ],
+  "responses": [
+    "Each academic department is managed by a Head of Department. Contact the administration office for the current HOD names and department contact details."
+  ]
+},
+{
+  "tag": "collegeHistory",
+  "patterns": [
+    "When was the college established?",
+    "Tell me about the college history",
+    "What is the history of the college?",
+    "How old is the college?",
+    "College establishment details"
+  ],
+  "responses": [
+    "For accurate information about the college's establishment, history and important milestones, please refer to the college prospectus or contact the administration office."
+  ]
+},
+{
+  "tag": "eventsCalendar",
+  "patterns": [
+    "What events are coming up?",
+    "Show me the college events calendar",
+    "Are there any upcoming college events?",
+    "When is the next college festival?",
+    "College event schedule"
+  ],
+  "responses": [
+    "The college may organize academic events, cultural programs, sports competitions, seminars and student activities throughout the year. Contact the student affairs department for the latest event calendar."
+  ]
+},
+{
+  "tag": "sportsAchievements",
+  "patterns": [
+    "What sports achievements have students received?",
+    "Has the college won any sports competitions?",
+    "Tell me about student sports achievements",
+    "What sports competitions do students participate in?",
+    "College sports records"
+  ],
+  "responses": [
+    "Students can participate in sports competitions and athletic events. Contact the sports department for verified achievements, awards and competition records."
+  ]
+},
+{
+  "tag": "studentFeedback",
+  "patterns": [
+    "How can I provide feedback?",
+    "Where can I submit student feedback?",
+    "How can I report a problem?",
+    "Can I give suggestions to the college?",
+    "Student feedback procedure"
+  ],
+  "responses": [
+    "Students can share feedback and suggestions through the administration office, student representatives or designated feedback channels."
+  ]
+},
+{
+  "tag": "rulesRegulations",
+  "patterns": [
+    "What are the college rules?",
+    "Tell me about college regulations",
+    "What rules should students follow?",
+    "Are there student guidelines?",
+    "College rules and regulations"
+  ],
+  "responses": [
+    "Students are expected to follow academic guidelines, attendance requirements, examination rules, campus discipline and other institutional regulations. Refer to the student handbook for complete details."
+  ]
+},
+{
+  "tag": "dressCode",
+  "patterns": [
+    "Is there a dress code?",
+    "What should students wear to college?",
+    "Is a uniform compulsory?",
+    "Are casual clothes allowed?",
+    "College dress code details"
+  ],
+  "responses": [
+    "Students should follow the dress code and appearance guidelines prescribed by the college. Contact the administration office for the applicable rules."
+  ]
+},
+{
+  "tag": "raggingPolicy",
+  "patterns": [
+    "What is the college anti-ragging policy?",
+    "Is ragging prohibited?",
+    "How can I report ragging?",
+    "What happens if someone is involved in ragging?",
+    "Anti-ragging rules"
+  ],
+  "responses": [
+    "Ragging, bullying and harassment should not be tolerated. Students who experience or witness such behaviour should report it immediately to college authorities or the designated student support committee."
+  ]
+}
+
+  ]
+}
